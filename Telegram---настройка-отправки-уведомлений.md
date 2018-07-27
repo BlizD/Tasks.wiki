@@ -4,7 +4,8 @@
  
 <img width="212" alt="tokenbot" src="https://user-images.githubusercontent.com/10989306/43127858-35a15ee0-8f39-11e8-85e9-d559b1b9d7c4.png">
 
-2. заполняем в пользователе ИДПользователяТелеграмм
-<img width="370" alt="default" src="https://user-images.githubusercontent.com/10989306/43127756-ee5132b8-8f38-11e8-925a-85c29cad964f.png">
+2. Указываем "Использовать рассылку через Телеграмм" = Да
+3. Заполняем в пользователе ИДПользователяТелеграмм
+<img width="370" alt="default" src="https://user-images.githubusercontent.com/10989306/43312864-2c4f045e-9197-11e8-9dad-42d4318b25da.jpg">
 
 Готово.
