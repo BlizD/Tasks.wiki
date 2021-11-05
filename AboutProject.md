@@ -1,6 +1,6 @@
 Добрый день, меня зовут Антон Иванов.
 
-Известно, что каждый программист хотя бы раз должен написать свою версию управлению задач.
+Известно, что каждый программист хотя бы раз должен написать свою версию управления задач.
 
 Поэтому я не был исключением у меня это вторая попытка.
 
@@ -23,7 +23,7 @@
 
 Есть [общий чат телеграмма](https://t.me/mtasks), в котором 120 человек обсуждают, задают вопросы и делятся своим опытом использования конфигурации.
 
-Недавно спросил в чате какое количество задач и пользователей, вот что ответили:
+Недавно задал вопрос участникам чата, какое у них количество задач и количество участников, вот что ответили:
 ![image](https://user-images.githubusercontent.com/10989306/140503465-89c64cf1-3629-49bd-81c6-1e0618207263.png)
 
 ## Публикации и видео тех, кто также использует конфигурацию
@@ -46,7 +46,7 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 
 ## Проверка Sonar
 
-Большое спасибо Никите Грызлову и Игорю Zeegin за добавление проекта на сайт sonar.openbsl.ru
+Большое спасибо [Никите Грызлову](https://github.com/nixel2007) и [Игорю Zeegin](https://github.com/zeegin) за добавление проекта на сайт sonar.openbsl.ru
 
 Теперь наш проект [проверяется Sonar](https://sonar.openbsl.ru/dashboard?id=tasks) и BSL Language Server 
 
@@ -60,9 +60,26 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 **Большое спасибо ему за это**;
 * добавить возможность группировки задач на канбан доске горизонтально по пользователям;
 * выполнить встраивание библиотеки БИД для интеграции с 1с Документооборот;
+* покрыть основной функционал автоматическим тестированием;
 * и многое другое.
 
-## Еще раз благодарю всех, кто так или иначе помог проекту
+## Еще раз благодарю всех, кто так или иначе помог проекту:
+[pallid](https://github.com/pallid)
+[BUDIVAL](https://github.com/BUDIVAL)
+[GenVP](https://github.com/BUDIVAL)
+[BUDIVAL](https://github.com/GenVP)
+[etnety](https://github.com/etnety)
+[nixel2007](https://github.com/nixel2007)
+[zeegin](https://github.com/zeegin)
+[d-hurricane](https://github.com/d-hurricane)
+[Kim1C](https://github.com/Kim1C)
+[sldubinsky](https://github.com/sldubinsky)
+[xan333](https://github.com/xan333)
+[7OH](https://github.com/7OH)
+[hawkxtreme](https://github.com/hawkxtreme)
+
+
+
 
 
 
