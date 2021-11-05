@@ -65,27 +65,49 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 
 ## Еще раз благодарю всех, кто так или иначе помог проекту:
 [pallid](https://github.com/pallid)
+
 [BUDIVAL](https://github.com/BUDIVAL)
+
 [GenVP](https://github.com/BUDIVAL)
+
 [BUDIVAL](https://github.com/GenVP)
+
 [etnety](https://github.com/etnety)
+
 [nixel2007](https://github.com/nixel2007)
+
 [zeegin](https://github.com/zeegin)
+
 [d-hurricane](https://github.com/d-hurricane)
+
 [Kim1C](https://github.com/Kim1C)
+
 [sldubinsky](https://github.com/sldubinsky)
+
 [xan333](https://github.com/xan333)
+
 [7OH](https://github.com/7OH)
+
 [hawkxtreme](https://github.com/hawkxtreme)
+
 [dyuha07](https://github.com/dyuha07)
+
 [pihy86](https://github.com/pihy86)
+
 [serg33rus](https://github.com/serg33rus)
+
 [milanse](https://github.com/milanse)
+
 RomanUpworksTeam
+
 [CptAFK](https://github.com/CptAFK)
+
 [zarius7](https://github.com/zarius7)
+
 [capitoshko](https://github.com/capitoshko)
+
 [LakhnovAlexander](https://github.com/LakhnovAlexander)
+
 Если кого упустил напишите мне, добавлю тоже в список.
 
 
