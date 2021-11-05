@@ -23,7 +23,7 @@
 
 Есть [общий чат телеграмма](https://t.me/mtasks), в котором 120 человек обсуждают, задают вопросы и делятся своим опытом использования конфигурации.
 
-Недавно задал вопрос участникам чата, какое у них количество задач и количество участников, вот что ответили:
+Недавно задал вопрос участникам чата, какое у них количество задач и количество пользователей, вот что ответили:
 ![image](https://user-images.githubusercontent.com/10989306/140503465-89c64cf1-3629-49bd-81c6-1e0618207263.png)
 
 ## Публикации и видео тех, кто также использует конфигурацию
@@ -66,8 +66,7 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 ## Еще раз благодарю всех, кто так или иначе помог проекту:
 [pallid](https://github.com/pallid)
 [BUDIVAL](https://github.com/BUDIVAL)
-[GenVP](https://github.com/BUDIVAL)
-[BUDIVAL](https://github.com/GenVP)
+[GenVP](https://github.com/GenVP)
 [etnety](https://github.com/etnety)
 [nixel2007](https://github.com/nixel2007)
 [zeegin](https://github.com/zeegin)
@@ -81,11 +80,11 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 [pihy86](https://github.com/pihy86)
 [serg33rus](https://github.com/serg33rus)
 [milanse](https://github.com/milanse)
-RomanUpworksTeam
 [CptAFK](https://github.com/CptAFK)
 [zarius7](https://github.com/zarius7)
 [capitoshko](https://github.com/capitoshko)
 [LakhnovAlexander](https://github.com/LakhnovAlexander)
+RomanUpworksTeam
 
 Если кого-то упустил напишите мне, добавлю тоже в список.
 
