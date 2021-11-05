@@ -77,6 +77,16 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 [xan333](https://github.com/xan333)
 [7OH](https://github.com/7OH)
 [hawkxtreme](https://github.com/hawkxtreme)
+[dyuha07](https://github.com/dyuha07)
+[pihy86](https://github.com/pihy86)
+[serg33rus](https://github.com/serg33rus)
+[milanse](https://github.com/milanse)
+RomanUpworksTeam
+[CptAFK](https://github.com/CptAFK)
+[zarius7](https://github.com/zarius7)
+[capitoshko](https://github.com/capitoshko)
+[LakhnovAlexander](https://github.com/LakhnovAlexander)
+Если кого упустил напишите мне, добавлю тоже в список.
 
 
 
