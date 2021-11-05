@@ -87,7 +87,7 @@ RomanUpworksTeam
 [capitoshko](https://github.com/capitoshko)
 [LakhnovAlexander](https://github.com/LakhnovAlexander)
 
-Если кого упустил напишите мне, добавлю тоже в список.
+Если кого-то упустил напишите мне, добавлю тоже в список.
 
 
 
