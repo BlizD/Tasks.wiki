@@ -41,6 +41,7 @@ https://infostart.ru/1c/articles/1470366/
 ![image](https://user-images.githubusercontent.com/10989306/140504175-5369c188-c949-4f7b-9f94-4a16366304b1.png)
 
 ## Отзывы о программе 
+http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 ![image](https://user-images.githubusercontent.com/10989306/140507873-5c559e1d-9c3c-42a7-b505-94c0892d4b2d.png)
 
 ## Проверка Sonar
