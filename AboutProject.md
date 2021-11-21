@@ -24,7 +24,7 @@
 Есть [общий чат телеграмма](https://t.me/mtasks), в котором 120 человек обсуждают, задают вопросы и делятся своим опытом использования конфигурации.
 
 Недавно задал вопрос участникам чата, какое у них количество задач и количество пользователей, вот что ответили:
-![image](https://user-images.githubusercontent.com/10989306/140606682-106b87c9-9751-4df3-92dc-dddc7b349796.png)
+![image](https://user-images.githubusercontent.com/10989306/142755663-34623b3c-1744-4757-9c93-34f74325c48f.png)
 
 
 ## Публикации и видео тех, кто также использует конфигурацию
@@ -65,6 +65,7 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 * и многое другое.
 
 ## Еще раз благодарю всех, кто так или иначе помог проекту:
+[79Vlad](https://github.com/79Vlad)
 [pallid](https://github.com/pallid)
 [BUDIVAL](https://github.com/BUDIVAL)
 [GenVP](https://github.com/GenVP)
