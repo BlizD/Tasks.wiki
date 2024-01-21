@@ -4,6 +4,8 @@ Wiki
 
 [Отзывы пользователей](https://github.com/BlizD/Tasks/wiki/Отзывы-пользователей)
 
+[Как настроить уведомления на почту](https://github.com/BlizD/Tasks/wiki/Как-настроить-уведомления-на-почту)
+
 [Telegram настройка отправки уведомлений](https://github.com/BlizD/Tasks/wiki/Telegram---%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8-%D1%83%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B9)
 
 [Как добавлять через телеграмм текущие дела, задачи, вопросы](https://github.com/BlizD/Tasks/wiki/Как-добавлять-через-телеграмм-текущие-дела,-задачи,-вопросы)
