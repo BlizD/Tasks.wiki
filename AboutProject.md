@@ -52,8 +52,8 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 Теперь наш проект [проверяется Sonar](https://sonar.openbsl.ru/dashboard?id=tasks) и BSL Language Server 
 
 ## Планы развития конфигурации (обновление списка 20.07.2025)
-* #282 обеспечить связь коммитов из git и задач в конфигурации;
-* #351 реализовать канбан доску для ввода времени по задачам (Tempo - Jira) 
+* [#282](https://github.com/BlizD/Tasks/issues/282) обеспечить связь коммитов из git и задач в конфигурации;
+* [#351](https://github.com/BlizD/Tasks/issues/351) реализовать канбан доску для ввода времени по задачам (Tempo - Jira) 
 * реализовать загрузку задач из Jira;
 * реализовать более удобную работу со спринтами;
 * добавить возможность группировки задач на канбан доске горизонтально по пользователям;
@@ -87,7 +87,13 @@ http://forum.infostart.ru/forum24/topic264963/message2682031/#message2682031
 [zarius7](https://github.com/zarius7)
 [capitoshko](https://github.com/capitoshko)
 [LakhnovAlexander](https://github.com/LakhnovAlexander)
-RomanUpworksTeam
+[RomanUpworksTeam](RomanUpworksTeam)
+[Badya67](https://github.com/Badya67)
+[KnightAlone](https://infostart.ru/profile/48625/)
+[DenVortEP](https://github.com/DenVortEP)
+[PahomovAA](https://github.com/PahomovAA)
+[RuDaVa](https://github.com/RuDaVa)
+[@OLEG-LV](https://github.com/OLEG-LV)
 
 Если кого-то упустил напишите мне, добавлю тоже в список.
 
